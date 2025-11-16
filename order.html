@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order - Sweet Heaven Bakery</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<div id="loader">Building Your Order... 🛍️</div>
+<header>Order Now 🧾</header>
+
+<nav>
+ <a href="index.html">Home</a>
+ <a href="menu.html">Menu</a>
+ <a href="order.html">Order</a>
+ <a href="contact.html">Contact</a>
+</nav>
+
+<h2 class="section-title">Place Your Order</h2>
+
+<div style="display:flex; justify-content:center;">
+    <form style="background:#FFC69D; padding:25px; border-radius:12px; width:320px; border:3px solid #E06B80;">
+        <label>Name:</label><br>
+        <input id="name" type="text" style="width:100%; margin-bottom:10px;"><br>
+        <label>Item:</label><br>
+        <input id="item" type="text" style="width:100%; margin-bottom:10px;"><br>
+        <label>Quantity:</label><br>
+        <input id="qty" type="number" style="width:100%; margin-bottom:15px;"><br>
+        <button onclick="placeOrder(); return false;">Submit Order</button>
+    </form>
+</div>
+
+<footer>© 2025 Sweet Heaven Bakery</footer>
+</body>
+</html>
