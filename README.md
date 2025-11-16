@@ -27,3 +27,4 @@ Fully usable without database or backend
 
 Pull requests are welcome!
 For major changes, please open an issue first to discuss what you’d like to improve.
+Preview>>https://anirbanchattaraj.github.io/Sweet-Heaven-Bakery/
