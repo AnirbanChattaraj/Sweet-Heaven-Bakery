@@ -3,7 +3,7 @@
 Sweet Heaven Bakery is a simple and elegant multi-page website designed using HTML, CSS, and JavaScript.
 It features a premium, warm color palette and delivers a delightful browsing experience for users seeking delicious cakes, cupcakes, and pastries.
 
-🌟 Features
+🌟 Features:-
 
 Attractive & premium UI with pastel bakery theme
 
@@ -17,7 +17,7 @@ Order form with instant confirmation
 
 Fully usable without database or backend
 
-📌 Highlights
+📌 Highlights:-
 
 ✔ SEO-friendly code
 ✔ Kids-friendly + premium bakery theme
